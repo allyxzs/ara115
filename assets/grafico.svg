@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340">
+  <rect width="820" height="340" rx="24" fill="#050505"/>
+  <text x="48" y="58" fill="#f8fafc" font-size="26" font-weight="bold" font-family="sans-serif">ARA 115 · APIs Explicadas</text>
+  <text x="48" y="86" fill="#67e8f9" font-size="15" font-family="sans-serif">status dos 4 cenários da demonstração (1 erro de propósito)</text>
+  <text x="48" y="152" fill="#cbd5e1" font-size="16" font-family="sans-serif">2xx · deu certo</text>
+  <rect x="330" y="130" width="400" height="30" rx="15" fill="#22d3ee"/>
+  <text x="742" y="152" fill="#f8fafc" font-size="18" font-weight="bold" font-family="sans-serif">3</text>
+  <text x="48" y="222" fill="#cbd5e1" font-size="16" font-family="sans-serif">4xx · pedido com problema</text>
+  <rect x="330" y="200" width="133" height="30" rx="15" fill="#f472b6"/>
+  <text x="475" y="222" fill="#f8fafc" font-size="18" font-weight="bold" font-family="sans-serif">1</text>
+</svg>
