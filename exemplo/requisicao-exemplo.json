@@ -1,0 +1,5 @@
+{
+  "metodo": "POST",
+  "caminho": "/pedidos",
+  "corpo": { "produto_id": 3, "quantidade": 2 }
+}
