@@ -1,0 +1,18 @@
+[package]
+name = "ara115"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 115 APIs Explicadas — o que é uma API e como consumir a primeira, com requisições simuladas locais e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara115"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara115"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
